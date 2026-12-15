@@ -7,6 +7,20 @@ de inimigos e 6 chefes, e desbloqueie novas naves com a sua pontuação.
 Também existe uma versão jogável no navegador neste repositório
 (`index.html`), usada no QR code da apresentação do projeto.
 
+## Capturas
+
+| Menu | Jogabilidade |
+|---|---|
+| ![Menu principal](screenshots/menu.png) | ![Onda de inimigos](screenshots/gameplay.png) |
+
+| Chefe: Sentinela (fase 1) | Chefe: Núcleo Colapsante (fase 3) |
+|---|---|
+| ![Chefe Sentinela](screenshots/boss1.png) | ![Chefe Núcleo Colapsante](screenshots/boss3.png) |
+
+| Chefe: Singularidade (fase 6) | Onda densa no Difícil |
+|---|---|
+| ![Chefe Singularidade](screenshots/boss6.png) | ![Onda com muitos tiros](screenshots/waves.png) |
+
 ## Como jogar
 
 - **Mover:** setas ou WASD, ou o mouse
